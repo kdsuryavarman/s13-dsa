@@ -4,7 +4,7 @@ A DSA-based project focused on managing hospital OPD queues, tracking patient ar
 
 ### Team Members
 
-| Student ID | Name | Role |
+| Student ID | Name 
 |---|---|---|
 | 2620030238 | K D Surya Varman 
 | 2620030237 | Diwakarla Sohum 
